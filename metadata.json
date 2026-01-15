@@ -1,0 +1,5 @@
+{
+  "name": "Football Match Predictor",
+  "description": "An advanced football match analysis and prediction tool powered by Gemini. Enter two teams to get a detailed breakdown of statistics, form, and expert betting recommendations.",
+  "requestFramePermissions": []
+}
